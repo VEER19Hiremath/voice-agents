@@ -1,0 +1,10 @@
+# Normalise line endings for text, and keep binaries byte-for-byte.
+* text=auto
+
+*.pdf binary
+*.woff2 binary
+*.png binary
+*.jpg binary
+
+# Windows-only scripts keep CRLF so PowerShell never sees a stray LF file.
+*.ps1 text eol=crlf

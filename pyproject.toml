@@ -1,0 +1,9 @@
+[project]
+name = "call-flow-students"
+version = "0.1.0"
+description = "A simple LiveKit voice tutor for first-year students, using Sarvam for speech and chat."
+requires-python = ">=3.10"
+dependencies = [
+    "livekit-agents[sarvam]>=1.8.6,<2",
+    "python-dotenv>=1.0",
+]

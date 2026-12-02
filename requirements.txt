@@ -1,0 +1,15 @@
+# Call Flow Students — the two packages this agent needs.
+#
+#   python -m venv .venv
+#   .venv\Scripts\activate
+#   python -m pip install -r requirements.txt
+#
+# The [sarvam] extra is what pulls in livekit-plugins-sarvam, which carries
+# all three Sarvam models: Saaras (STT), 105B Conversations (LLM), Bulbul (TTS).
+#
+# Stay on LiveKit Agents 1.x. Agents 2.0 renames AgentSession, so agent.py
+# would stop importing. Versions below are the ones this project was built on;
+# requirements-lock.txt has every transitive package if you need an exact copy.
+
+livekit-agents[sarvam]==1.8.12
+python-dotenv==1.2.4
